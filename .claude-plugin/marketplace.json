@@ -1,0 +1,14 @@
+{
+  "name": "invoicegen",
+  "description": "InvoiceGen: Invoices for freelancers, fast.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "invoicegen",
+      "source": "./",
+      "description": "Invoices for freelancers, fast: create invoice, calculate totals, supported currencies, render invoice text."
+    }
+  ]
+}

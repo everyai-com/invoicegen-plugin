@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "invoicegen": {
+      "type": "http",
+      "url": "https://invoice-gen.magicteams.ai/mcp"
+    }
+  }
+}

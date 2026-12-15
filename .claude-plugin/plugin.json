@@ -1,0 +1,28 @@
+{
+  "name": "invoicegen",
+  "version": "1.0.0",
+  "description": "Invoices for freelancers, fast: create invoice, calculate totals, supported currencies, render invoice text.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://invoice-gen.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/invoicegen-plugin",
+  "license": "MIT",
+  "keywords": [
+    "calculate",
+    "create",
+    "currencies",
+    "invoice",
+    "render",
+    "supported",
+    "text",
+    "totals",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "InvoiceGen",
+  "documentationUrl": "https://invoice-gen.magicteams.ai/",
+  "supportUrl": "https://invoice-gen.magicteams.ai/support",
+  "privacyPolicyUrl": "https://invoice-gen.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://invoice-gen.magicteams.ai/terms"
+}
