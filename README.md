@@ -4,14 +4,8 @@ Invoices for freelancers, fast. A Claude plugin by Magicteams AI that connects t
 
 Tools: Create invoice, Calculate totals, Supported currencies, Render invoice text.
 
-- Website: https://invoice-gen.magicteams.ai/
-- Privacy: https://invoice-gen.magicteams.ai/privacy
-- Terms: https://invoice-gen.magicteams.ai/terms
-- Support: https://invoice-gen.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/invoicegen-plugin
-/plugin install invoicegen@invoicegen
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.

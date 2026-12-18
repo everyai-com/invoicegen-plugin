@@ -1,6 +1,6 @@
 {
   "name": "invoicegen",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Invoices for freelancers, fast: create invoice, calculate totals, supported currencies, render invoice text.",
   "author": {
     "name": "Magicteams AI"
